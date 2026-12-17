@@ -1,16 +1,16 @@
 {
-  "version": "2.6.0",
+  "version": "2.7.0",
   "description": "Compute maintainability metrics for source code in many languages",
   "homepage": "https://github.com/dekobon/big-code-analysis",
   "license": "MPL-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dekobon/big-code-analysis/releases/download/v2.6.0/big-code-analysis-2.6.0-x86_64-pc-windows-msvc.zip",
-      "hash": "af14f8582ba7b8be6eca607fa7c23ad92450ffd67c5a863060de3cf8d6898011"
+      "url": "https://github.com/dekobon/big-code-analysis/releases/download/v2.7.0/big-code-analysis-2.7.0-x86_64-pc-windows-msvc.zip",
+      "hash": "7b662014bd21380c1290d9b5bc931d032f170e63a0cf9d39876bd3e2d09ee75a"
     },
     "arm64": {
-      "url": "https://github.com/dekobon/big-code-analysis/releases/download/v2.6.0/big-code-analysis-2.6.0-aarch64-pc-windows-msvc.zip",
-      "hash": "8a75cf32829d20e0a9d20d9ba2bdc3bcd2870dd29ff55511c4c5b6c2689fdf20"
+      "url": "https://github.com/dekobon/big-code-analysis/releases/download/v2.7.0/big-code-analysis-2.7.0-aarch64-pc-windows-msvc.zip",
+      "hash": "24341d3b6b7623cb8daeed7f6093db6c9a816636a184186ca0c56c2aedf59e53"
     }
   },
   "bin": ["bca.exe", "bca-web.exe"],
